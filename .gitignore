@@ -1,0 +1,58 @@
+# ---- Secrets & runtime state ----
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.agent-state.json
+
+# ---- Dependencies ----
+node_modules
+.pnpm-store/
+
+# ---- External OKX skills (symlinked from sibling project) ----
+# These are OKX's official skills; clone them into .agents/skills/ separately
+# via the onchainos installer or symlink from your own workspace.
+.agents/skills
+.agents/skills/**
+
+# ---- Build output ----
+.next
+.turbo
+out
+build
+dist
+coverage
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# ---- Foundry ----
+contracts/out
+contracts/cache
+contracts/lib
+contracts/broadcast
+
+# ---- Logs ----
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# ---- OS / editor ----
+.DS_Store
+**/.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+.idea
+.vscode
+*.swp
+*.swo
+
+# ---- Temp ----
+.tmp
+tmp/
+*.tmp
+/tmp/swap-tx.json
